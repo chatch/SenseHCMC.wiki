@@ -1,1 +1,2 @@
-Welcome to the SenseHCMC wiki!
+[[PM Sensors]]
+[[Weather Sensors]]
